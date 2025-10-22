@@ -8,6 +8,6 @@ These devices are widely used in agriculture, horticulture, fish farming, and ur
 
 The **main objective** of a **mechanized scarecrow project** is:
 
-> **To automatically and effectively deter birds and animals from damaging crops or property by using motion, sound, light, or water-based mechanisms.**
+To automatically and effectively deter birds and animals from damaging crops or property by using motion, sound, light, or water-based mechanisms.
 
 This project aims to **reduce crop loss**, **minimize human intervention**, and provide a **sustainable and efficient alternative** to traditional scarecrows through **automation and smart deterrent techniques**.
