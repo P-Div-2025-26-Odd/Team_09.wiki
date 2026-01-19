@@ -129,3 +129,108 @@
 
 </body>
 </html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Problem Definition - Mechanized Scarecrow</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f4f6f9;
+        padding:20px;
+    }
+    h1,h2{
+        text-align:center;
+        color:#2c3e50;
+    }
+    .box{
+        background:white;
+        padding:15px;
+        margin:20px auto;
+        width:90%;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:10px;
+    }
+    th,td{
+        border:1px solid #000;
+        padding:8px;
+        text-align:left;
+    }
+    th{
+        background:#ffd500;
+    }
+    .note{
+        background:#e8f0fe;
+        padding:12px;
+        margin-top:10px;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<h1>Mechanized Scarecrow</h1>
+<h2>Problem Definition</h2>
+
+<div class="box">
+<p><b>Problem Definition:</b> Design a mechanized scarecrow that is an automatic bird and animal repelling system that uses motion, sound, and sensors to protect crops from farmers or gardens without human presence. These devices are more effective because they incorporate motion, sound, and even light to scare pests, providing 24/7 security by combining features like moving arms, recorded sounds like predator calls, and in some cases, solar-powered systems. This provides a more humane and environmentally friendly pest control method compared to traditional techniques.</p>
+</div>
+
+<div class="box">
+<h3>Problem Definition Version 1.1</h3>
+<table>
+<tr><th>Objectives</th><th>Requirements</th></tr>
+<tr><td>Be capable of working autonomously without human input?</td><td>Autonomous mechanized robot</td></tr>
+<tr><td>What is the power source for this prototype?</td><td>Rechargeable battery</td></tr>
+<tr><td>Are all parts easily repairable and replaceable?</td><td>Easy part replacement and repair</td></tr>
+<tr><td>Is it portable?</td><td>Yes</td></tr>
+<tr><td>Is the scarecrow required to withstand outdoor weather conditions?</td><td>Waterproof materials, protected electronics</td></tr>
+</table>
+</div>
+
+<div class="box">
+<h3>Problem Definition Version 1.2</h3>
+<table>
+<tr><th>Constraints</th><th>Requirements</th></tr>
+<tr><td>What is the budget?</td><td>Under 5000 INR</td></tr>
+<tr><td>What is the dimension of the model?</td><td>1.5 ft × 1.5 ft × 1.5 ft</td></tr>
+<tr><td>What is the sound range of the model?</td><td>10 m</td></tr>
+<tr><td>How much weight can it withstand?</td><td>3 to 5 kg</td></tr>
+</table>
+
+<p class="note">
+Design a mechanized scarecrow must be developed under a budget of 5000 INR.  
+Size limited to 1.5 ft × 1.5 ft × 1.5 ft.  
+Weight capacity must not exceed 5 kg.  
+Sound range should be 10 m.  
+The core challenge is delivering a functional system within tight cost and size limits.
+</p>
+</div>
+
+<div class="box">
+<h3>Problem Definition Version 1.3</h3>
+<table>
+<tr><th>Functions</th><th>Requirements</th></tr>
+<tr><td>Does the scarecrow detect the presence of birds using sensors?</td><td>Sensor</td></tr>
+<tr><td>Does it automatically reset to its original position after scaring away birds?</td><td>Self retraction</td></tr>
+<tr><td>Can it work autonomously?</td><td>Yes</td></tr>
+<tr><td>Can it harm animals and humans?</td><td>No</td></tr>
+<tr><td>Will it collect data on pest activity?</td><td>No</td></tr>
+</table>
+
+<p class="note">
+Design a mechanized scarecrow must be developed as a cohesive and reliable single-platform system capable of fulfilling all required operational functions.  
+The system must operate fully autonomously, detect pests, repel them safely, and ensure long-term durability for outdoor agricultural use.
+</p>
+</div>
+
+</body>
+</html>
+
