@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mechanized Scarecrow - Project Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #aaa;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background: #2ecc71;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+        .green {
+            background: #d4edda;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Project Name : Mechanized Scarecrow</h2>
+
+<table>
+    <tr>
+        <th>Questions</th>
+        <th>Answers</th>
+        <th>Objectives</th>
+        <th>Constraints</th>
+        <th>Functions</th>
+    </tr>
+
+    <tr>
+        <td>What is the budget?</td>
+        <td>Under 5000 INR</td>
+        <td></td><td class="green">Yes</td><td></td>
+    </tr>
+    <tr>
+        <td>What is the dimension of the model?</td>
+        <td>1.5 × 1.5 × 1.5</td>
+        <td></td><td class="green">Yes</td><td></td>
+    </tr>
+    <tr>
+        <td>Does the scarecrow detect the presence of birds using sensors?</td>
+        <td>Yes</td>
+        <td></td><td></td><td class="green">Yes</td>
+    </tr>
+    <tr>
+        <td>Does it automatically reset to its original position after scaring away birds?</td>
+        <td>Yes</td>
+        <td></td><td></td><td class="green">Yes</td>
+    </tr>
+    <tr>
+        <td>Is the system capable of working autonomously without human input?</td>
+        <td>Yes</td>
+        <td class="green">Yes</td><td></td><td></td>
+    </tr>
+    <tr>
+        <td>What is the power source for this prototype?</td>
+        <td>Rechargeable battery</td>
+        <td class="green">Yes</td><td></td><td></td>
+    </tr>
+    <tr>
+        <td>Easy to use?</td>
+        <td>Yes</td>
+        <td class="green">Yes</td><td></td><td></td>
+    </tr>
+    <tr>
+        <td>How much weight it can withstand?</td>
+        <td>3 to 5 kg</td>
+        <td></td><td class="green">Yes</td><td></td>
+    </tr>
+    <tr>
+        <td>Are all parts easily repairable and replaceable?</td>
+        <td>Yes</td>
+        <td></td><td></td><td class="green">Yes</td>
+    </tr>
+    <tr>
+        <td>Can it harm animals and humans?</td>
+        <td>No</td>
+        <td></td><td></td><td class="green">Yes</td>
+    </tr>
+    <tr>
+        <td>Is the scarecrow required to withstand outdoor weather conditions?</td>
+        <td>Yes</td>
+        <td class="green">Yes</td><td></td><td></td>
+    </tr>
+    <tr>
+        <td>What is sound range of the model?</td>
+        <td>10 m</td>
+        <td></td><td class="green">Yes</td><td></td>
+    </tr>
+    <tr>
+        <td>Is it portable?</td>
+        <td>Yes</td>
+        <td class="green">Yes</td><td></td><td></td>
+    </tr>
+    <tr>
+        <td>Range of the prototype</td>
+        <td>5 m</td>
+        <td></td><td class="green">Yes</td><td></td>
+    </tr>
+    <tr>
+        <td>Will it collect data in the pest activity?</td>
+        <td>No</td>
+        <td></td><td></td><td class="green">Yes</td>
+    </tr>
+</table>
+
+</body>
+</html>
